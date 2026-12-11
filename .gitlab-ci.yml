@@ -1,0 +1,16 @@
+stages:
+  - lint
+
+default:
+  image: python:3.11-slim
+
+verification-syntaxe:
+  stage: lint
+  script:
+    - python -m py_compile modele/preparer_donnees.py modele/convertir_tflite.py modele/explorer_dataset.py
+
+analyse-flake8:
+  stage: lint
+  script:
+    - pip install flake8
+    - flake8 modele --select=E9,F63,F7,F82 --show-source --statistics

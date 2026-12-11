@@ -1,0 +1,20 @@
+# Images du dataset : trop lourdes pour Git
+data/
+*.zip
+
+# Fichiers Python générés automatiquement
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Fichiers Android générés automatiquement ou propres à chaque ordinateur
+build/
+.gradle/
+.idea/
+local.properties
+*.apk
+*.iml
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
